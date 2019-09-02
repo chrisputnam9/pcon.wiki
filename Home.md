@@ -1,5 +1,5 @@
 # Getting Started
-OK, so you read [this](https://github.com/chrisputnam9/pcon/blob/master/README.md) and your situation also seems like a good use-case for a PHP console tool?  Here we go then!
+OK, so you read [this](https://github.com/chrisputnam9/pcon/blob/master/README.md#why-create-console-tools-in-php) and your situation also seems like a good use-case for a PHP console tool?  Here we go then!
 
 ## Install PCon
 (if you don't already have it installed)
@@ -30,4 +30,4 @@ PENDING
 # Development Cookbook
 Reference the information here to help you as you build your console tools.
 
-## [[Documentation of Methods and Options|Cookbook-Methods-and-Options]]
+ - [[Documentation of Methods and Options|Cookbook-Methods-and-Options]]
