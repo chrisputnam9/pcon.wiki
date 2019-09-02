@@ -1,10 +1,7 @@
-# Development Cookbook
-Reference the information here to help you as you build your console tools.
+# Getting Started
+OK, so you read [this](https://github.com/chrisputnam9/pcon/blob/master/README.md) and your situation also seems like a good use-case for a PHP console tool?  Here we go then!
 
-## Getting Started
-OK, so your situation also seems like a good use-case for a PHP console tool?  Here we go then!
-
-### Install PCon
+## Install PCon
 (if you don't already have it installed)
 
  1. Clone this repository to the directory of your choice.  This directory can be kept and updated for
@@ -13,16 +10,24 @@ OK, so your situation also seems like a good use-case for a PHP console tool?  H
  2. CD to your local pcon folder (cd ~/dev/pcon)
  3. Make sure pcon is executable - run `chmod +x ./pcon`
 
-### Create a New Console Tool
+## Create a New Console Tool
  1. CD to your local pcon folder (cd ~/dev/pcon)
- 2. Run `./pcon create` (optionally, run `./pcon help create` to see arguments)
+ 2. Run `./pcon create` (optionally, run `./pcon help create` to see usage)
  3. Follow prompts to specify details
  4. Program your functionality
 
-### Package a Console Tool
+## Customize and Test Your Tool
+Reference [Development Cookbook](#development-cookbook) section
+
+## Package a Console Tool
  1. CD to your local pcon folder (cd ~/dev/pcon)
- 2. Run `./pcon package` (optionally, run `./pcon help package` to see arguments)
+ 2. Run `./pcon package` (optionally, run `./pcon help package` to see usage)
  3. Follow prompts to specify deails
 
+## Deliver a Packaged Console Tool
+PENDING
+
+# Development Cookbook
+Reference the information here to help you as you build your console tools.
+
 ## [[Documentation of Methods and Options|Cookbook-Methods-and-Options]]
-[[Building new methods and options, with built-in documentation|Cookbook-Methods-and-Options]]
