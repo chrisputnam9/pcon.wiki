@@ -5,11 +5,11 @@
     ----------------------------------------------------------------------------------------------------
     | METHOD                   | INFO                                                                  |
     ----------------------------------------------------------------------------------------------------
-    | create                   | Create a new PHP console tool - interactive, or specify options       |
-    | package                  | Package a PHP console tool - interactive, or specify options          |
     | backup                   | Backup a file or files to the configured backup folder                |
+    | create                   | Create a new PHP console tool - interactive, or specify options       |
     | help                     | Shows help/usage information.                                         |
     | install                  | Install a packaged PHP console tool                                   |
+    | package                  | Package a PHP console tool - interactive, or specify options          |
     | update                   | Update an installed PHP console tool                                  |
     | version                  | Output version information                                            |
     ----------------------------------------------------------------------------------------------------
@@ -18,20 +18,12 @@
     ----------------------------------------------------------------------------------------------------
     | OPTION                   | TYPE         | INFO                                                   |
     ----------------------------------------------------------------------------------------------------
-    | --console-abstract-path  | (string)     | Path to console_abstract.php                           |
-    | --update-check-hash      | (binary)     | Whether to check hash of download when updating        |
-    | --update-version-url     | (string)     | URL to check for latest version number info            |
-    | --backup-age-limit       | (string)     | Age limit of backups to keep- number of days           |
-    | --backup-dir             | (string)     | Default backup directory                               |
-    | --install-path           | (string)     | Install path of this tool                              |
+    | --allow-root             | (boolean)    | OK to run as root                                      |
     | --stamp-lines            | (boolean)    | Stamp output lines                                     |
-    | --step                   | (boolean)    | Enable stepping points                                 |
-    | --timezone               | (string)     | Timezone - from http://php.net/manual/en/timezones.    |
-    | --update-auto            | (int)        | How often to automatically check for an update (seconds, 0 to disable)|
-    | --update-last-check      | (string)     | Formatted timestap of last update check (UTC)          |
     | --verbose                | (boolean)    | Enable verbose output                                  |
     ----------------------------------------------------------------------------------------------------
     Use no- to set boolean option to false - eg. --no-stamp-lines
+    Less common options are hidden.  Use --verbose to show ALL options.
 
 # Config File
 Options can be set in config. Options in config will be overridden by those passed by flags.
