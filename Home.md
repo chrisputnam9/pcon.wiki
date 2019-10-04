@@ -19,9 +19,24 @@ Reference [Development Cookbook](#development-cookbook) section
  1. CD to your local pcon folder (cd ~/dev/pcon)
  2. Run `./pcon package` (optionally, run `./pcon help package` to see usage)
  3. Follow prompts to specify deails
+ 4. Note the hash that is output during packaging, to use for delivery
 
 ## Deliver a Packaged Console Tool
-PENDING
+Delivery strategies may vary, but here is an example with github:
+
+ 1. Within your repository, add a 'dist' folder, and place your packaged script here
+ 2. In your github readme, include lines like these:
+
+        Download Latest Version (1.0.1):
+        https://raw.githubusercontent.com/chrisputnam9/pcon/master/tests/dist/test-thing-script
+
+        Latest Version Hash (md5):
+        8a8a3682d7ad710ed7e4a780b4678b74
+    
+    If you adjust the wording or organization, adjust the update regex patterns in your PHP
+    accordingly.
+
+ 3. Update the hash and version number whenever you package and deploy a new version
 
 # More Information
  - [[Full PCon Script Usage Reference|PCon:-Usage]]
