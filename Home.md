@@ -36,7 +36,8 @@ Delivery strategies may vary, but here is an example with github:
     If you adjust the wording or organization, adjust the update regex patterns in your PHP
     accordingly.
 
- 3. Update the hash and version number whenever you package and deploy a new version
+ 3. Update update_* properties in your code to point to the readme file url
+ 4. Update the hash and version number whenever you package and deploy a new version
 
 # More Information
  - [[Full PCon Script Usage Reference|PCon:-Usage]]
